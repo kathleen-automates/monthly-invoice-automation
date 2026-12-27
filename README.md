@@ -13,7 +13,7 @@ Say a consultant signs a $24,000 project: $8,000 down, then four monthly payment
 1. The down payment is scheduled for when the project is approved. Installments follow on the first Monday of each month.
 2. Every invoice gets a row in the sheet with its amount, milestone and scheduled date.
 3. The owner ticks "Approved" on the ones that are ready.
-4. Each morning at 8, the script looks for approved invoices whose date has arrived. It creates them in QuickBooks and saves a PDF to the customer's Google Drive folder.
+4. Each morning between 8 and 9, the script looks for approved invoices whose date has arrived. It creates them in QuickBooks and saves a PDF to the customer's Google Drive folder.
 5. QuickBooks emails the invoice, with the consultant on copy.
 6. The sheet marks it "Sent" only after QuickBooks confirms the email went out.
 
@@ -36,7 +36,7 @@ Say a consultant signs a $24,000 project: $8,000 down, then four monthly payment
 - An invoice number that appears on two rows blocks both of them.
 - Each project's installments are added up and compared with the contract total. A mismatch shows "Check".
 
-A row that fails is held, and the reason is written in its Notes column. There's also a "Check rows" menu item that lists every problem without sending anything.
+A row that fails is held, and the reason is written in its Notes column. There's also a "Check rows" menu item that lists what would stop each unsent row, without sending anything.
 
 ![WRN-03 held because the customer name was not found](monthly-invoice-automation-images/customer-not-found.png)
 
@@ -68,6 +68,8 @@ Some invoiced dates in the sheet are earlier than the scheduled ones. I ran thos
 
 QuickBooks can only put the customer's name and the invoice number in its email. The project and installment are on the attached invoice instead.
 
+The script only connects to a QuickBooks sandbox, even in live mode. Using it with a real company means changing the QuickBooks address in the code and connecting with production keys.
+
 ## Why not just use recurring invoices?
 
 For one customer on a fixed monthly amount, QuickBooks' own recurring invoices are the better choice. This is for businesses running several projects at once, where someone wants to approve every invoice in one place and catch mistakes before they go out.
@@ -75,6 +77,10 @@ For one customer on a fixed monthly amount, QuickBooks' own recurring invoices a
 ## Built with
 
 Google Sheets, Google Apps Script, QuickBooks Online (sandbox), Google Drive, Gmail
+
+## The code
+
+The full script is in [Code.gs](Code.gs). It runs inside the Google Sheet and uses the OAuth2 library for Apps Script to connect to QuickBooks. The QuickBooks keys are kept in Script Properties, so they aren't in the code.
 
 ## Related
 
