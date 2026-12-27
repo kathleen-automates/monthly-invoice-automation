@@ -17,15 +17,15 @@ Say a consultant signs a $24,000 project: $8,000 down, then four monthly payment
 5. QuickBooks emails the invoice, with the consultant on copy.
 6. The sheet marks it "Sent" only after QuickBooks confirms the email went out.
 
-![Invoice Log tab with approvals, dates and statuses](images/invoice-log.png)
+![Invoice Log tab with approvals, dates and statuses](monthly-invoice-automation-images/invoice-log.png.png)
 
 *The Invoice Log. Each row is one invoice, and nothing is sent until "Approved" is ticked.*
 
-![Invoice created in the QuickBooks sandbox](images/quickbooks-invoice.png)
+![Invoice created in the QuickBooks sandbox](monthly-invoice-automation-images/quickbooks-invoice.png)
 
 *An invoice the script created in the QuickBooks sandbox.*
 
-![Invoice email in the test inbox](images/invoice-email.png)
+![Invoice email in the test inbox](monthly-invoice-automation-images/invoice-email.png)
 
 *The email QuickBooks sends. In demo mode it lands in a test inbox.*
 
@@ -38,11 +38,11 @@ Say a consultant signs a $24,000 project: $8,000 down, then four monthly payment
 
 A row that fails is held, and the reason is written in its Notes column. There's also a "Check rows" menu item that lists every problem without sending anything.
 
-![WRN-03 held because the customer name was not found](images/customer-not-found.png)
+![WRN-03 held because the customer name was not found](monthly-invoice-automation-images/customer-not-found.png)
 
 *The customer name on WRN-03 is missing its last letter. I left it that way to show the check working: the script couldn't match the name, so it held the invoice and said why.*
 
-![Projects tab with one total marked Check](images/project-check.png)
+![Projects tab with one total marked Check](monthly-invoice-automation-images/project-check.png)
 
 *The same typo shows up on the Projects tab. Wrenfield has $16,000 scheduled against an $18,000 contract, so it's marked "Check".*
 
