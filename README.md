@@ -84,7 +84,7 @@ The full script is in [Code.gs](Code.gs). It runs inside the Google Sheet and us
 
 ## Related
 
-I also built a follow-up automation for unpaid invoices. It sends reminders at 3, 14 and 30 days overdue, and the final notice waits for approval.
+I also built an [unpaid invoice follow-up](https://github.com/kathleen-automates/unpaid-invoice-follow-up) that works with this one. It sends reminders at 3, 14 and 30 days overdue, and the final notice waits for approval.
 
 ## Contact
 
